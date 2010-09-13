@@ -19,6 +19,15 @@ $ sudo make install
 
 Or obtain the "source directly":http://github.com/pnegre/python-whiteboard/archives/master.
 
+h2. Using python-whiteboard
+
+Various programs you should try with python-whiteboard:
+
+* Ardesia: http://code.google.com/p/ardesia/
+* Phun: http://www.phunland.com/wiki/Home
+* Gimp
+* Cellwriter
+
 h2. Development 
 
 All development is carried here, on github, in this public repository. Consider subscribing to "the python-whiteboard development mailing list":http://groups.google.com/group/python-whiteboard if you want to get development updates.
