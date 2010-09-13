@@ -23,8 +23,8 @@ h2. Using python-whiteboard
 
 Various programs you should try with python-whiteboard:
 
-* "Ardesia":http://code.google.com/p/ardesia/ Ardesia helps you to make colored free-hand annotations with digital ink on your computer screen, record it and share on the network.
-* "Phun":http://www.phunland.com/wiki/Home It may look like a toy, but Phun (and Algodoo) are based on highly competitive technologies for interactive multiphysics simulation, ranging from novel physical models and variational integrators to high performance numerical methods
+* "Ardesia":http://code.google.com/p/ardesia/ helps you to make colored free-hand annotations with digital ink on your computer screen, record it and share on the network.
+* "Phun":http://www.phunland.com/wiki/Home is based on highly competitive technologies for interactive multiphysics simulation, ranging from novel physical models and variational integrators to high performance numerical methods
 * Gimp
 * Cellwriter
 
