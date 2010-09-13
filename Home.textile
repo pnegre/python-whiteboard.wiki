@@ -23,8 +23,8 @@ h2. Using python-whiteboard
 
 Various programs you should try with python-whiteboard:
 
-* Ardesia: http://code.google.com/p/ardesia/
-* Phun: http://www.phunland.com/wiki/Home
+* "Ardesia":http://code.google.com/p/ardesia/
+* "Phun":http://www.phunland.com/wiki/Home
 * Gimp
 * Cellwriter
 
