@@ -6,7 +6,7 @@ There are alternatives to this application, if it does not meet your requierment
 
 h2. Development 
 
-Consider subscribing to this list if you want to get development updates: "link":http://groups.google.com/group/python-whiteboard
+All development is carried here, on github, in this public repository. Consider subscribing to this list if you want to get development updates: "link":http://groups.google.com/group/python-whiteboard
 
 Feel free to register and submit opinions / suggestions / bugs
 
