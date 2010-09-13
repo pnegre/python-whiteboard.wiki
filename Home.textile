@@ -2,7 +2,7 @@ h1. Welcome to the python-whiteboard wiki!
 
 "python-whiteboard" is a program for the gnu/linux platform whose purpose is to allow you to operate a low-cost electronic whiteboard, using a wiimote and an IR pen. It's based on Johnny Chung Lee's idea. See "his page":http://johnnylee.net/projects/wii/. Also, look at the "wiimote project":http://www.wiimoteproject.com/ page.
 
-There are alternatives to this application, if it does not meet your requierments: "linux-whiteboard":http://code.google.com/p/linux-whiteboard/ is developed in C++, and "wiimote-whiteboard":http://www.uweschmidt.org/wiimote-whiteboard by Uwe Schmidt is written in JAVA.
+There are alternatives to this application, if it does not meet your requirements: "linux-whiteboard":http://code.google.com/p/linux-whiteboard/ is developed in C++, and "wiimote-whiteboard":http://www.uweschmidt.org/wiimote-whiteboard by Uwe Schmidt is written in JAVA.
 
 h2. Download the program
 
