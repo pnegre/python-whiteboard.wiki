@@ -19,7 +19,7 @@ $ sudo make install
 
 h2. Development 
 
-All development is carried here, on github, in this public repository. Consider subscribing to "the python-whiteboard development mail list":http://groups.google.com/group/python-whiteboard if you want to get development updates: 
+All development is carried here, on github, in this public repository. Consider subscribing to "the python-whiteboard development mailing list":http://groups.google.com/group/python-whiteboard if you want to get development updates: 
 
 Feel free to register and submit opinions / suggestions / bugs
 
