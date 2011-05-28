@@ -4,6 +4,8 @@ h1. Welcome to the python-whiteboard wiki!
 
 There are alternatives to this application, if it does not meet your requirements: "linux-whiteboard":http://code.google.com/p/linux-whiteboard/ is developed in C++, and "wiimote-whiteboard":http://www.uweschmidt.org/wiimote-whiteboard by Uwe Schmidt is written in JAVA.
 
+Also, there exists another python program (developed around the same time as this one) called gtk wiimote whiteboard. You can find it "here":http://stepd.ca/gtkwhiteboard/
+
 h2. Download the program
 
 To download and try the program yourself, you'll need linux compatible bluetooth hardware installed in your computer, and an IR pen. You can "build one yourself":http://www.google.es/search?sourceid=chrome&ie=UTF-8&q=how+to+build+ir+pen or buy online: "penteractive.us":http://penteractive.us/ or "3Pinteract":http://www.3pinteract.co.nz/
