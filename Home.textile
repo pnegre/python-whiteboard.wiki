@@ -19,7 +19,7 @@ $ cd python-whiteboard
 $ make all
 $ sudo make install
 
-Or obtain the "source directly":http://github.com/pnegre/python-whiteboard/archives/master.
+Or obtain the "source directly":https://github.com/pnegre/python-whiteboard/archive/master.zip.
 
 h2. Using python-whiteboard
 
