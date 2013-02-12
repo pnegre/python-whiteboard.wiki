@@ -10,7 +10,7 @@ h2. Download the program
 
 To download and try the program yourself, you'll need linux compatible bluetooth hardware installed in your computer, and an IR pen. You can "build one yourself":http://www.google.es/search?sourceid=chrome&ie=UTF-8&q=how+to+build+ir+pen or buy online: "penteractive.us":http://penteractive.us/ or "3Pinteract":http://www.3pinteract.co.nz/
 
-If you're using Ubuntu or debian, it's rather easy: download the ".deb package":http://github.com/pnegre/python-whiteboard/downloads and install it (the install tool should install the dependencies, or at least inform you what packages do you need to install first).
+If you're using Ubuntu or debian, it's rather easy: download the ".deb package":http://dl.dropbox.com/u/1188340/python-whiteboard%20deb%20packages/python-whiteboard_1.0.3_all.deb and install it (the install tool should install the dependencies, or at least inform you what packages do you need to install first).
 
 You can obtain the latest (development) version using git. Then, install it directly:
 
