@@ -28,8 +28,8 @@ Various programs you should try with python-whiteboard:
 * "Ardesia":http://code.google.com/p/ardesia/ helps you to make colored free-hand annotations with digital ink on your computer screen, record it and share on the network.
 * "Phun":http://www.phunland.com/wiki/Home is based on highly competitive technologies for interactive multiphysics simulation, ranging from novel physical models and variational integrators to high performance numerical methods
 * "Open Sankoré":http://open-sankore.org/ is a free Interactive Whiteboard Software
-* Gimp
-* Cellwriter
+* "GIMP":http://gimp.org is the GNU Image Manipulation Program
+* "Cellwriter":http://freecode.com/projects/cellwriter  is a grid-entry natural handwriting input panel
 
 h2. Development 
 
